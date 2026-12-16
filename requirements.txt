@@ -1,0 +1,21 @@
+# Data
+statsbombpy==1.22.0
+pandas==3.1.2
+numpy==2.4.6
+
+# Modelling
+scikit-learn==1.9.1
+xgboost==3.2.0
+
+# Visualisation (EDA)
+matplotlib==3.11.2
+seaborn==0.13.2
+mplsoccer==1.8.2
+
+# Web service
+fastapi==0.168.1
+uvicorn==0.57.0
+requests==2.34.2
+
+# Notebooks
+ipykernel==7.4.0
