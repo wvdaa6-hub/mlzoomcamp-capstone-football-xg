@@ -1,0 +1,5 @@
+# Dependencies for the prediction service only (used by the Dockerfile)
+scikit-learn==1.9.1
+numpy==2.4.6
+fastapi==0.168.1
+uvicorn==0.57.0
