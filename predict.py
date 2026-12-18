@@ -6,6 +6,7 @@ import pickle
 from pathlib import Path
 
 from fastapi import FastAPI
+from fastapi.responses import RedirectResponse
 from pydantic import BaseModel, Field
 
 from features import distance_and_angle, freeze_frame_features
@@ -38,6 +39,12 @@ class Shot(BaseModel):
 
 
 app = FastAPI(title="Football xG", description="Expected goals model trained on StatsBomb open data")
+
+
+@app.get("/", include_in_schema=False)
+def root():
+    """Redirect the root URL to the interactive API docs."""
+    return RedirectResponse(url="/docs")
 
 
 @app.get("/health")
