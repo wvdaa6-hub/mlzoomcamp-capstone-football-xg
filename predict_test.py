@@ -23,5 +23,5 @@ shot = {
     ],
 }
 
-response = requests.post(url, json=shot, timeout=10)
+response = requests.post(url, json=shot, timeout=90)
 print(response.json())   # StatsBomb xG for this shot: 0.085
